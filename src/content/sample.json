@@ -1,86 +1,60 @@
 {
-  "columns": 3,
+  "columns": 2,
   "columnGap": 30,
+  "margins": {
+    "top": 40,
+    "right": 30,
+    "bottom": 40,
+    "left": 30
+  },
   "paragraphs": [
-    {
-      "textRuns": [
-        { "text": "Lorem ", "style": { "fontSize": 20, "kerning": true } },
-        { "text": "ipsum", "style": { "fontSize": 20, "italic": true } },
-        { "text": " dolor sit amet, ", "style": { "fontSize": 20 } },
-        { "text": "consectetur", "style": { "fontSize": 20, "bold": true } },
-        { "text": " adipiscing elit.", "style": { "fontSize": 20 } }
-      ],
-      "paragraphStyle": { "lineHeight": 28, "align": "justify", "firstLineIndent": 30 }
-    },
-    {
-      "textRuns": [
-        { "text": "Phasellus ", "style": { "fontSize": 18 } },
-        { "text": "viverra", "style": { "fontSize": 18, "underline": true } },
-        { "text": " nisi at ", "style": { "fontSize": 18 } },
-        { "text": "nunc suscipit", "style": { "fontSize": 18, "smallCaps": true } },
-        { "text": " posuere.", "style": { "fontSize": 18 } }
-      ],
-      "paragraphStyle": { "lineHeight": 26, "align": "left" },
-      "anchoredObjects": [
-        {
-          "type": "image",
-          "src": "/images/mountain.png",
-          "width": 160,
-          "height": 100,
-          "wrap": "tight",
-          "offsetX": 10,
-          "offsetY": -5
-        }
-      ]
-    },
-    {
-      "textRuns": [
-        { "text": "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; ", "style": { "fontSize": 18 } },
-        { "text": "Aliquam", "style": { "fontSize": 18, "bold": true } },
-        { "text": " erat volutpat. Praesent viverra massa at elit cursus.", "style": { "fontSize": 18 } }
-      ],
-      "paragraphStyle": { "lineHeight": 28, "align": "justify" }
-    },
-    {
-      "textRuns": [
-        { "text": "Table Example:", "style": { "fontSize": 16, "bold": true } }
-      ],
-      "anchoredObjects": [
-        {
-          "type": "table",
-          "rows": 2,
-          "columns": 3,
-          "width": 240,
-          "height": 100,
-          "cells": [
-            { "text": "Header 1", "style": { "bold": true } },
-            { "text": "Header 2", "style": { "bold": true } },
-            { "text": "Header 3", "style": { "bold": true } },
-            { "text": "Row 1 Col 1" },
-            { "text": "Row 1 Col 2" },
-            { "text": "Row 1 Col 3" }
-          ]
-        }
-      ]
-    },
-    {
-      "textRuns": [
-        { "text": "Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. ", "style": { "fontSize": 18 } },
-        { "text": "Sed porttitor lectus nibh.", "style": { "fontSize": 18, "italic": true } },
-        { "text": " Nulla porttitor accumsan tincidunt.", "style": { "fontSize": 18 } }
-      ],
-      "paragraphStyle": { "lineHeight": 26, "align": "justify" },
-      "anchoredObjects": [
-        {
-          "type": "image",
-          "src": "/images/flower.png",
-          "width": 100,
-          "height": 140,
-          "wrap": "square",
-          "offsetX": 15,
-          "offsetY": 0
-        }
-      ]
-    }
+    { "textRuns": [ { "text": "Typography Matters", "style": { "fontSize": 28, "bold": true } } ], "paragraphStyle": { "lineHeight": 36, "align": "center", "spaceAfter": 20 } },
+    { "textRuns": [ { "text": "Good type improves readability.", "style": { "fontSize": 18 } } ], "paragraphStyle": { "lineHeight": 24, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Kerning refines letter spacing.", "style": { "fontSize": 18, "italic": true } } ], "paragraphStyle": { "lineHeight": 24, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Leading adjusts line spacing.", "style": { "fontSize": 18 } } ], "paragraphStyle": { "lineHeight": 24, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Contrast guides the reader’s eye.", "style": { "fontSize": 18, "bold": true } } ], "paragraphStyle": { "lineHeight": 24, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Whitespace improves focus.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Use fewer typefaces for harmony.", "style": { "fontSize": 16, "italic": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Hierarchy creates visual order.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Align text for clean layouts.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Consistency improves rhythm.", "style": { "fontSize": 16, "bold": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Legibility comes before style.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Avoid very long lines.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Short lines are easier to read.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Use italics for emphasis.", "style": { "fontSize": 16, "italic": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Bold draws attention naturally.", "style": { "fontSize": 16, "bold": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Avoid overusing decorative fonts.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Combine serif and sans-serif wisely.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Tracking adjusts letter spacing globally.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Use spacing to separate sections.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Balance text with white space.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Avoid stretching text artificially.", "style": { "fontSize": 16, "italic": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Size headings for clear hierarchy.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Use grids for organized layouts.", "style": { "fontSize": 16, "bold": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Avoid widows and orphans.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Break long text into small chunks.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Numbers align best with tabular fonts.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Small caps add subtle elegance.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Use consistent margins.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Align images with baseline grids.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Use callouts for key points.", "style": { "fontSize": 16, "bold": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Color can enhance hierarchy.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Dark text on light background is ideal.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Check contrast for accessibility.", "style": { "fontSize": 16, "italic": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Avoid all caps for long text.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Use italics sparingly.", "style": { "fontSize": 16, "italic": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Stick to two or three font weights.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Avoid very tight line spacing.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Typographic scale helps balance text.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Consider reading distance for size.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Combine bold and color for emphasis.", "style": { "fontSize": 16, "bold": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Use paragraph spacing instead of tabs.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Embrace simplicity over complexity.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Always check line breaks visually.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Avoid color combinations that vibrate.", "style": { "fontSize": 16, "italic": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Baseline grids keep text aligned.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Consistent spacing improves clarity.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Test type on multiple screen sizes.", "style": { "fontSize": 16 } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } },
+    { "textRuns": [ { "text": "Typography is visual storytelling.", "style": { "fontSize": 16, "bold": true } } ], "paragraphStyle": { "lineHeight": 22, "align": "justify", "spaceAfter": 12 } }
   ]
 }
