@@ -77,8 +77,6 @@ export async function shapeText(text, hb, fontInfo, fontSize = 24, options = {})
   // Get shaped results
   const glyphInfos = buffer.json(font);
 
-  console.log('HarfBuzz shaped glyphs:', glyphInfos);
-
   // Convert to our format with OpenType.js paths
   const scale = fontSize / otFont.unitsPerEm;
   const shapedGlyphs = [];

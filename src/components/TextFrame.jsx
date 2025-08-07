@@ -14,26 +14,21 @@ export default function TextFrame({ width, height, documentData, showDebug = fal
       try {
         setIsLoading(true);
         setError(null);
-        
-		console.log("Initializing HarfBuzz...");
-		const hb = await initHarfBuzz();
-        console.log("Loading font...");
-        const fontInfo = await loadFont("/fonts/MinionPro.otf");
-        console.log("Font loaded:", fontInfo.otFont.names.fontFamily);
 
-        console.log("Computing layout...");
+        const hb = await initHarfBuzz();
+        const fontInfo = await loadFont("/fonts/MinionPro.otf");
+
         const layoutResult = await computeLayout(
           { ...documentData, frameWidth: width, frameHeight: height },
           fontInfo,
-		  hb
+          hb
         );
 
-        console.log("Layout result:", layoutResult);
         setLayoutInfo(layoutResult);
 
         // Create rendering nodes
         const renderNodes = [];
-        
+
         // Add background
         renderNodes.push(
           <Rect
@@ -47,7 +42,7 @@ export default function TextFrame({ width, height, documentData, showDebug = fal
             strokeWidth={1}
           />
         );
-        
+
         // Add debug guides if enabled
         if (showDebug) {
           renderNodes.push(...createDebugGuides(layoutResult, width, height, documentData));
@@ -58,12 +53,12 @@ export default function TextFrame({ width, height, documentData, showDebug = fal
           .filter(glyph => glyph.pathData && glyph.pathData.trim() !== '')
           .map((glyph, i) => {
             const style = glyph.style || {};
-            
+
             // Determine fill color
             let fill = '#000000';
             if (style.bold) fill = '#000000';
             if (style.italic) fill = '#222222';
-            
+
             return (
               <Path
                 key={`glyph-${i}`}
@@ -81,7 +76,7 @@ export default function TextFrame({ width, height, documentData, showDebug = fal
         renderNodes.push(...glyphNodes);
         setNodes(renderNodes);
         setIsLoading(false);
-        
+
       } catch (err) {
         console.error("Error in layout and render:", err);
         setError(err.message);
@@ -94,11 +89,11 @@ export default function TextFrame({ width, height, documentData, showDebug = fal
 
   if (isLoading) {
     return (
-      <div style={{ 
-        width, 
-        height, 
-        display: 'flex', 
-        alignItems: 'center', 
+      <div style={{
+        width,
+        height,
+        display: 'flex',
+        alignItems: 'center',
         justifyContent: 'center',
         border: '1px solid #ccc',
         backgroundColor: '#f9f9f9'
@@ -113,11 +108,11 @@ export default function TextFrame({ width, height, documentData, showDebug = fal
 
   if (error) {
     return (
-      <div style={{ 
-        width, 
-        height, 
-        display: 'flex', 
-        alignItems: 'center', 
+      <div style={{
+        width,
+        height,
+        display: 'flex',
+        alignItems: 'center',
         justifyContent: 'center',
         border: '1px solid #f00',
         backgroundColor: '#ffe6e6'
@@ -135,12 +130,12 @@ export default function TextFrame({ width, height, documentData, showDebug = fal
       <Stage width={width} height={height}>
         <Layer>{nodes}</Layer>
       </Stage>
-      
+
       {/* Layout info */}
       {layoutInfo && (
-        <div style={{ 
-          marginTop: '10px', 
-          fontSize: '12px', 
+        <div style={{
+          marginTop: '10px',
+          fontSize: '12px',
           color: '#666',
           fontFamily: 'monospace'
         }}>
@@ -160,15 +155,15 @@ function createDebugGuides(layoutResult, width, height, documentData) {
   const guides = [];
   const margins = documentData.margins || { top: 20, right: 20, bottom: 20, left: 20 };
   const columnGap = documentData.columnGap || 20;
-  
+
   // Column guides
   if (layoutResult.columns > 1) {
     const availableWidth = width - margins.left - margins.right;
     const columnWidth = (availableWidth - (layoutResult.columns - 1) * columnGap) / layoutResult.columns;
-    
+
     for (let i = 0; i < layoutResult.columns; i++) {
       const x = margins.left + i * (columnWidth + columnGap);
-      
+
       // Column boundaries
       guides.push(
         <Line
@@ -180,7 +175,7 @@ function createDebugGuides(layoutResult, width, height, documentData) {
           opacity={0.5}
         />
       );
-      
+
       guides.push(
         <Line
           key={`column-right-${i}`}
@@ -193,7 +188,7 @@ function createDebugGuides(layoutResult, width, height, documentData) {
       );
     }
   }
-  
+
   // Margin guides
   guides.push(
     <Rect
@@ -209,7 +204,7 @@ function createDebugGuides(layoutResult, width, height, documentData) {
       opacity={0.3}
     />
   );
-  
+
   // Baseline guides (sample every few lines)
   const uniqueBaselines = [...new Set(layoutResult.glyphs.map(g => Math.round(g.y)))];
   uniqueBaselines.slice(0, 10).forEach((y, i) => {
@@ -224,6 +219,6 @@ function createDebugGuides(layoutResult, width, height, documentData) {
       />
     );
   });
-  
+
   return guides;
 }
